@@ -4,4 +4,4 @@
 ```vim
 highlight link FugitiveDeltaText DiffText
 ```
-<img src="https://github.com/farhanmustar/fugitive-delta.nvim/wiki/git.png" alt="Fugitive Delta Demo" />
+<img src="https://github.com/farhanmustar/fugitive-delta.nvim/wiki/youtube.png" alt="Fugitive Delta Demo" />
